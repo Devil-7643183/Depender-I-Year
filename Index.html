@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bio Data Form</title>
+    <style>
+        body { font-family: Arial; }
+        form {
+            width: 400px;
+            padding: 20px;
+            border: 1px solid #000;
+            border-radius: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+        }
+        button {
+            padding: 10px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+<h2>Bio Data Form</h2>
+
+<form>
+    <label>Full Name:</label>
+    <input type="text" required>
+
+    <label>Father's Name:</label>
+    <input type="text" required>
+
+    <label>Mother's Name:</label>
+    <input type="text" required>
+
+    <label>Date of Birth:</label>
+    <input type="date" required>
+
+    <label>Gender:</label>
+    <select required>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select>
+
+    <label>Address:</label>
+    <textarea rows="3"></textarea>
+
+    <label>Email:</label>
+    <input type="email">
+
+    <label>Phone:</label>
+    <input type="tel">
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
